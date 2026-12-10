@@ -1,5 +1,62 @@
 {
   "about": "Feed for the Holiday Fun Facts section on ellismo.com/christmas. The site reads this file from raw.githubusercontent.com. A daily scheduled task adds each newly published Christmas or Hanukkah fact or quiz Short (Dec 10-26, 2026). Newest first. Only add posts that are live on YouTube.",
   "updated": "2026-12-10",
-  "items": []
+  "items": [
+    {
+      "id": "dreidel-spin",
+      "holiday": "hanukkah",
+      "label": "Hanukkah Questie Quiz!",
+      "title": "Why Doesn't a Spinning Dreidel Fall Over?",
+      "youtubeId": "YIYqZpyX-10",
+      "publishedAt": "2026-12-09T20:30:02-06:00"
+    },
+    {
+      "id": "gingerbread-real-gold",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Gingerbread Covered in REAL Gold?!",
+      "youtubeId": "IvZIEKc9JAM",
+      "publishedAt": "2026-12-09T18:30:32-06:00"
+    },
+    {
+      "id": "gingerbread-show-off-snack",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Gingerbread Used to Be a SHOW-OFF Snack",
+      "youtubeId": "CEDWrsSmk9g",
+      "publishedAt": "2026-12-09T15:00:13-06:00"
+    },
+    {
+      "id": "gingerbread-houses-fairy-tale",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Gingerbread Houses Came From a Fairy Tale?!",
+      "youtubeId": "DalUjz7j8fs",
+      "publishedAt": "2026-12-08T15:00:11-06:00"
+    },
+    {
+      "id": "gingerbread-sweet-and-spicy",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Why Gingerbread Smells Sweet AND Spicy",
+      "youtubeId": "tlhv7fKDsL8",
+      "publishedAt": "2026-12-07T15:00:32-06:00"
+    },
+    {
+      "id": "kids-ate-their-abcs",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Kids Used to EAT Their ABCs",
+      "youtubeId": "KZVSMfrKs7s",
+      "publishedAt": "2026-12-06T15:00:14-06:00"
+    },
+    {
+      "id": "ginger-not-a-root",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Ginger Isn't Actually a Root?!",
+      "youtubeId": "Fl8JVeAI6xo",
+      "publishedAt": "2026-12-05T15:00:36-06:00"
+    }
+  ]
 }
