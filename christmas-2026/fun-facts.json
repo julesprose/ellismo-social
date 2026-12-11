@@ -3,6 +3,38 @@
   "updated": "2026-12-10",
   "items": [
     {
+      "id": "saturnalia-roman-party",
+      "holiday": "christmas",
+      "label": "Christmas Questie Quiz!",
+      "title": "The Roman Party That Was a Lot Like Christmas",
+      "youtubeId": "67m5YiVZDLc",
+      "publishedAt": "2026-12-10T20:30:25-06:00"
+    },
+    {
+      "id": "hanukkah-foods-fried-in-oil",
+      "holiday": "hanukkah",
+      "label": "Fun Hanukkah Fact!",
+      "title": "Why Are Hanukkah Foods Fried in Oil?",
+      "youtubeId": "5UGb10zwUEM",
+      "publishedAt": "2026-12-10T18:30:35-06:00"
+    },
+    {
+      "id": "queen-cookies-of-guests",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "A Queen Made Cookies of Her Guests?!",
+      "youtubeId": "a3PvQ9CPw6g",
+      "publishedAt": "2026-12-10T15:00:35-06:00"
+    },
+    {
+      "id": "hanukkah-date",
+      "holiday": "hanukkah",
+      "label": "Hanukkah Questie Quiz!",
+      "title": "Why Does Hanukkah Start on a Different Date Each Year?",
+      "youtubeId": "jKOuqjBWEE8",
+      "publishedAt": "2026-12-10T12:06:43-06:00"
+    },
+    {
       "id": "dreidel-spin",
       "holiday": "hanukkah",
       "label": "Hanukkah Questie Quiz!",
