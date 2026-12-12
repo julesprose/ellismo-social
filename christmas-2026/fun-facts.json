@@ -1,7 +1,47 @@
 {
   "about": "Feed for the Holiday Fun Facts section on ellismo.com/christmas. The site reads this file from raw.githubusercontent.com. A daily scheduled task adds each newly published Christmas or Hanukkah fact or quiz Short (Dec 10-26, 2026). Newest first. Only add posts that are live on YouTube.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "id": "sol-invictus-december-25",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Who Did Ancient Romans Celebrate on December 25?",
+      "youtubeId": "44f5lBIAtdY",
+      "publishedAt": "2026-12-11T18:30:02-06:00"
+    },
+    {
+      "id": "menorah-nine-candles",
+      "holiday": "hanukkah",
+      "label": "Fun Hanukkah Fact!",
+      "title": "Why Does a Menorah Have 9 Candles?",
+      "youtubeId": "d0H5akIBu3Y",
+      "publishedAt": "2026-12-11T17:04:42-06:00"
+    },
+    {
+      "id": "before-christmas-solstice",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "What Did People Celebrate Before Christmas?",
+      "youtubeId": "qIqCWA9BKnE",
+      "publishedAt": "2026-12-11T16:03:41-06:00"
+    },
+    {
+      "id": "fresh-ginger-zippy",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Why Is Fresh Ginger So ZIPPY?",
+      "youtubeId": "TyQGumDL3Ic",
+      "publishedAt": "2026-12-11T15:00:25-06:00"
+    },
+    {
+      "id": "menorah-in-window",
+      "holiday": "hanukkah",
+      "label": "Fun Hanukkah Fact!",
+      "title": "Why Do People Put Menorahs in the Window?",
+      "youtubeId": "-8CW83dV5Ss",
+      "publishedAt": "2026-12-11T09:05:33-06:00"
+    },
     {
       "id": "saturnalia-roman-party",
       "holiday": "christmas",
