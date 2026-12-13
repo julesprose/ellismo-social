@@ -1,7 +1,23 @@
 {
   "about": "Feed for the Holiday Fun Facts section on ellismo.com/christmas. The site reads this file from raw.githubusercontent.com. A daily scheduled task adds each newly published Christmas or Hanukkah fact or quiz Short (Dec 10-26, 2026). Newest first. Only add posts that are live on YouTube.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "id": "romans-have-christmas",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Did Ancient Romans Have Christmas?",
+      "youtubeId": "JzDpoAcvWnE",
+      "publishedAt": "2026-12-12T16:04:23-06:00"
+    },
+    {
+      "id": "dried-ginger-extra-spicy",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Why Is Dried Ginger Extra Spicy? Chemistry!",
+      "youtubeId": "gyeehLo2GCc",
+      "publishedAt": "2026-12-12T15:00:12-06:00"
+    },
     {
       "id": "sol-invictus-december-25",
       "holiday": "christmas",
