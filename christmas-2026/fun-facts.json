@@ -11,6 +11,22 @@
       "publishedAt": "2026-12-16T16:00:00-06:00"
     },
     {
+      "id": "christmas-dance-party",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Christmas Dance Party! Dance Along With Ellis Mo",
+      "youtubeId": "LNQrmyz6NgY",
+      "publishedAt": "2026-12-15T16:00:00-06:00"
+    },
+    {
+      "id": "add-more-spicy-power",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Add More Spicy Power! Gingerbread Baking Song",
+      "youtubeId": "ATWzinJLq_M",
+      "publishedAt": "2026-12-15T10:00:00-06:00"
+    },
+    {
       "id": "where-was-jesus-born",
       "holiday": "christmas",
       "label": "Fun Christmas Fact!",
@@ -51,6 +67,14 @@
       "publishedAt": "2026-12-13T15:00:27-06:00"
     },
     {
+      "id": "bake-gingerbread-cookies",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "Bake Gingerbread Cookies With Us! Baking Song for Kids",
+      "youtubeId": "ExYcl7dGZjg",
+      "publishedAt": "2026-12-13T11:00:00-06:00"
+    },
+    {
       "id": "romans-have-christmas",
       "holiday": "christmas",
       "label": "Fun Christmas Fact!",
@@ -65,6 +89,14 @@
       "title": "Why Is Dried Ginger Extra Spicy? Chemistry!",
       "youtubeId": "gyeehLo2GCc",
       "publishedAt": "2026-12-12T15:00:12-06:00"
+    },
+    {
+      "id": "my-gingerbread-guy-song",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "My Gingerbread Guy: Christmas Song for Kids",
+      "youtubeId": "3iy0z9eQg3Y",
+      "publishedAt": "2026-12-12T11:00:00-06:00"
     },
     {
       "id": "sol-invictus-december-25",
