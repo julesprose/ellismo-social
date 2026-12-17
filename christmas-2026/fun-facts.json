@@ -1,7 +1,15 @@
 {
   "about": "Feed for the Holiday Fun Facts section on ellismo.com/christmas. The site reads this file from raw.githubusercontent.com. A daily scheduled task adds each newly published Christmas or Hanukkah fact or quiz Short (Dec 10-26, 2026). Newest first. Only add posts that are live on YouTube.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "id": "december-25-became-christmas",
+      "holiday": "christmas",
+      "label": "Fun Christmas Fact!",
+      "title": "How Did December 25th Become Christmas Day?",
+      "youtubeId": "1qKfILEQA-8",
+      "publishedAt": "2026-12-16T16:00:00-06:00"
+    },
     {
       "id": "where-was-jesus-born",
       "holiday": "christmas",
